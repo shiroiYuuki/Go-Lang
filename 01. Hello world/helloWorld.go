@@ -5,7 +5,7 @@
 
 package main
 
-import "fmt"
+import "fmt" // Package fmt digunakan untuk menampilkan informasi atau melakukan formatting.
 
 func main() {
 	fmt.Println("Hello World")

@@ -4,7 +4,7 @@
 
 # 🐹 Belajar Go-Lang untuk Pemula
 
-**Catatan, latihan, dan kode dari perjalanan belajarku menaklukkan bahasa Go, beberapa video demi beberapa video, satu commit demi satu commit.**
+**Catatan, latihan, dan kode dari perjalanan belajar gw bahasa Go, beberapa video demi beberapa video, satu commit demi satu commit.**
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
 [![YouTube](https://img.shields.io/badge/Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PL-CtdCApEFH_t5_dtCQZgWJqWF45WRgZw)
